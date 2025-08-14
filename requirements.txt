@@ -1,0 +1,19 @@
+# For Google API
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+
+# For PDF processing
+PyPDF2
+
+# For web scraping
+beautifulsoup4
+requests
+
+# For RAG/machine learning (a simple one to start)
+scikit-learn
+
+# Optional: For a more advanced RAG
+# langchain
+# llama-index
+# openai

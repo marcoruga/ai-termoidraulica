@@ -1,0 +1,8 @@
+# General Instructions for handling emails.
+# You can add rules here. For example:
+# - If the email is from "boss@example.com", mark it as important.
+# - If the email contains the word "urgent", prioritize it.
+
+This is a placeholder file for your custom email handling instructions.
+You can modify it as needed. The application will read this file to
+apply custom rules to email processing.
